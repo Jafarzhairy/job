@@ -1,0 +1,26 @@
+diff --git a/lib/main.dart b/lib/main.dart
+index d19a956..7c1486c 100644
+--- a/lib/main.dart
++++ b/lib/main.dart
+@@ -27,7 +27,7 @@ class MyApp extends StatelessWidget {
+       initialRoute: "/",
+       getPages: [
+         GetPage(name: "/", page: () => Homepage()),
+-        GetPage(name: "/Cart", page: () => cart(),),
++        GetPage(name: "/Carte", page: () => cart(),),
+       ],
+     );
+   }
+diff --git a/lib/view/HomePage.dart b/lib/view/HomePage.dart
+index 4e2a1f0..a7399f5 100644
+--- a/lib/view/HomePage.dart
++++ b/lib/view/HomePage.dart
+@@ -27,7 +27,7 @@ class _HomepageState extends State<Homepage> {
+         actions: [
+           IconButton(
+             onPressed: () {
+-              Get.toNamed(("/Cart"),);
++              Get.toNamed(("/Carte"),);
+             },
+             icon: Icon(Icons.shopping_cart),
+           ),

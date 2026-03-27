@@ -27,7 +27,7 @@ class MyApp extends StatelessWidget {
       initialRoute: "/",
       getPages: [
         GetPage(name: "/", page: () => Homepage()),
-        GetPage(name: "/Cart", page: () => cart(),),
+        GetPage(name: "/Carte", page: () => cart(),),
       ],
     );
   }

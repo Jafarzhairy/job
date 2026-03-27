@@ -27,7 +27,7 @@ class _HomepageState extends State<Homepage> {
         actions: [
           IconButton(
             onPressed: () {
-              Get.toNamed(("/Cart"),);
+              Get.toNamed(("/Carte"),);
             },
             icon: Icon(Icons.shopping_cart),
           ),
